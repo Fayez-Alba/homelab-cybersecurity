@@ -235,6 +235,7 @@ homelab-cybersecurity/
 
 - CompTIA Security+
 - Google Cybersecurity Analyst Certificate
+- Microsoft SC-900
 
 ---
 
